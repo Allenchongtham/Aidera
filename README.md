@@ -1,4 +1,4 @@
-# Aidera 
+# AI relief-camp platform that turns voice and text complaints into prioritised action for camp admins and government.
 ### AI-Powered Disaster Logistics & Relief Camp Grievance Assistant
 
 ---
